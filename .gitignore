@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.npz
+results/
+dataset/
+*.csv
+.env
