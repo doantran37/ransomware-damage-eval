@@ -1,0 +1,3 @@
+# keep the checksums valid on Windows
+ApplSci_supplementary/** -text
+SHA256SUMS -text

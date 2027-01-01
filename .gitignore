@@ -1,7 +1,7 @@
 __pycache__/
 *.pyc
-*.npz
+.env
 results/
 dataset/
-*.csv
-.env
+# unpacked from scores/*.zip
+ApplSci_supplementary/rerun/
