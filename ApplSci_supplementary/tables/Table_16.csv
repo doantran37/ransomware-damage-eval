@@ -1,0 +1,8 @@
+Model,AESCrypt,Firefox,Idle,Office,SDelete,Zip
+Gradient boosting,0,0,0,0,2,0
+Multilayer perceptron,0,0,1,0,17,0
+Random forest,0,0,16,0,0,0
+Causal CNN,14,0,0,0,29,0
+LSTM,1,0,0,0,100,0
+Logistic regression,20,30,0,0,0,0
+Cross-stream rule,20,0,0,0,0,80

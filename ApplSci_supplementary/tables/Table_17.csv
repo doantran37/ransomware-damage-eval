@@ -1,0 +1,19 @@
+Model,Response,L (MB),False termination,SD,Max.,Attacks acted on,Attacks not terminated,"Storage, benign (MB)"
+Gradient boosting,terminate 5 %,2211.2 ± 8.3,0.0 %,0.0 %,0.0 %,0.31,69.2 %,0.0
+Gradient boosting,"arm 10 %, terminate 1 %",2206.3 ± 7.8,0.0 %,0.0 %,0.0 %,0.31,69.2 %,3.0
+Gradient boosting,"arm 20 %, terminate 1 %",942.1 ± 622.6,0.0 %,0.0 %,0.0 %,0.73,69.2 %,58.3
+Multilayer perceptron,terminate 5 %,1415.9 ± 972.2,3.0 %,4.5 %,13.3 %,0.55,45.4 %,0.0
+Multilayer perceptron,"arm 10 %, terminate 1 %",1384.8 ± 961.6,2.2 %,3.6 %,11.7 %,0.57,51.7 %,36.4
+Multilayer perceptron,"arm 20 %, terminate 1 %",90.0 ± 18.4,2.2 %,3.6 %,11.7 %,0.93,51.7 %,117.0
+Random forest,terminate 5 %,291.8 ± 21.8,2.5 %,0.9 %,3.3 %,0.85,15.3 %,0.0
+Random forest,"arm 10 %, terminate 1 %",265.8 ± 12.0,1.7 %,1.4 %,3.3 %,0.86,17.5 %,0.07
+Random forest,"arm 20 %, terminate 1 %",166.6 ± 18.9,1.7 %,1.4 %,3.3 %,0.93,17.5 %,4.6
+Causal CNN,terminate 5 %,171.1 ± 20.9,7.2 %,4.9 %,15.0 %,0.90,9.5 %,0.0
+Causal CNN,"arm 10 %, terminate 1 %",122.8 ± 18.9,1.2 %,1.6 %,5.0 %,0.92,16.1 %,252.7
+Causal CNN,"arm 20 %, terminate 1 %",88.0 ± 8.5,1.2 %,1.6 %,5.0 %,0.92,16.1 %,494.3
+LSTM,terminate 5 %,171.0 ± 36.6,16.8 %,0.5 %,18.3 %,0.90,10.3 %,0.0
+LSTM,"arm 10 %, terminate 1 %",170.3 ± 36.9,16.8 %,0.5 %,18.3 %,0.90,10.5 %,6.4
+LSTM,"arm 20 %, terminate 1 %",136.5 ± 36.0,16.8 %,0.5 %,18.3 %,0.90,10.5 %,21.4
+Logistic regression,terminate 5 %,350.9,8.3 %,—,8.3 %,0.83,16.9 %,0.0
+Logistic regression,"arm 10 %, terminate 1 %",194.3,1.7 %,—,1.7 %,0.90,80.8 %,64.8
+Logistic regression,"arm 20 %, terminate 1 %",86.2,1.7 %,—,1.7 %,0.95,80.8 %,303.7

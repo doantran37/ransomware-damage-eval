@@ -1,0 +1,8 @@
+Model,fam,famvar,hw,hwonly,mix,rand
+Gradient boosting,543.5,2043.8,1321.2,4.3,257.8,0.5
+Multilayer perceptron,417.1,1290.7,1290.8,19.9,85.9,1.8
+Random forest,403.1,249.4,941.5,4.7,292.4,1.7
+Causal CNN,182.0,112.6,489.5,6.0,289.0,2.7
+LSTM,207.7,125.3,234.0,7.4,85.4,4.5
+Logistic regression,376.1,269.3,411.1,320.8,837.1,604.8
+Cross-stream rule,451.5,351.9,682.7,682.7,914.9,550.2

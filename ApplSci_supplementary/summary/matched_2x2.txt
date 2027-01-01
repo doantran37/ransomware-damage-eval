@@ -1,0 +1,10 @@
+gbdt 60
+ family seen  benign seen FP 0.003 det 1.00 E 9.4  by fold FP [0.   0.   0.   0.   0.   0.02] E [ 5.7  0.4  2.5  0.1  6.  41.7] fallback 0 sd 5.9 E ex-WannaCry 2.9
+ family unseen  benign seen FP 0.003 det 1.00 E 38.5  by fold FP [0.   0.   0.   0.   0.   0.02] E [8.800e+00 5.000e+00 5.200e+00 1.000e-01 1.390e+01 1.979e+02] fallback 0 sd 30.3 E ex-WannaCry 6.6
+ family seen  benign unseen FP 0.003 det 0.67 E 533.3  by fold FP [0.   0.   0.   0.   0.02 0.  ] E [8.1700e+02 9.0000e-01 3.9000e+00 1.0000e-01 7.9000e+00 2.3699e+03] fallback 0 sd 18.1 E ex-WannaCry 166.0
+ family unseen  benign unseen FP 0.003 det 0.67 E 535.5  by fold FP [0.   0.   0.   0.   0.02 0.  ] E [8.1700e+02 8.0000e+00 5.5000e+00 1.0000e-01 1.2700e+01 2.3699e+03] fallback 0 sd 17.8 E ex-WannaCry 168.7
+mlp 60
+ family seen  benign seen FP 0.003 det 1.00 E 13.4  by fold FP [0.   0.   0.   0.   0.   0.02] E [ 5.4  0.2  2.   0.1  5.8 66.9] fallback 0 sd 5.6 E ex-WannaCry 2.7
+ family unseen  benign seen FP 0.007 det 1.00 E 76.7  by fold FP [0.02 0.   0.02 0.   0.   0.  ] E [4.200e+00 1.700e+00 2.200e+00 1.000e-01 8.600e+00 4.436e+02] fallback 0 sd 34.3 E ex-WannaCry 3.4
+ family seen  benign unseen FP 0.020 det 0.70 E 488.1  by fold FP [0.   0.   0.   0.   0.12 0.  ] E [7.3280e+02 1.3000e+00 2.0000e+00 1.0000e-01 6.7000e+00 2.1856e+03] fallback 17 sd 93.8 E ex-WannaCry 148.6
+ family unseen  benign unseen FP 0.040 det 0.79 E 405.5  by fold FP [0.   0.   0.02 0.   0.22 0.  ] E [5.5380e+02 1.1500e+01 1.6000e+00 1.0000e-01 7.7000e+00 1.8585e+03] fallback 12 sd 169.4 E ex-WannaCry 114.9

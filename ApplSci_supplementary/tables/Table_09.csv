@@ -1,0 +1,7 @@
+Model,Protocol,Operations × 4 KB,Actual bytes,Unique blocks,L
+Gradient boosting,fam,543.5,543.1,485.5,643.6
+Gradient boosting,hwonly,4.3,4.3,4.3,25.8
+Gradient boosting,hw,1321.2,1320.0,1126.3,1358.3
+Multilayer perceptron,fam,417.1,416.7,374.3,500.6
+Multilayer perceptron,hwonly,19.9,19.9,19.9,47.0
+Multilayer perceptron,hw,1290.8,1289.5,1098.0,1329.5

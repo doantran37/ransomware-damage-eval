@@ -1,0 +1,12 @@
+Model,Protocol,"Train → test, tested pair",AUC,Detection,FP,Crossing (s),E (MB)
+Gradient boosting,fam,"i3 → i3, unseen",1.000,0.67,0.003,41.2,543.5 ± 1.6
+Gradient boosting,hwonly,"i3 → Celeron, seen",0.992,0.99,0.078,19.5,4.3 ± 1.2
+Gradient boosting,hw,"i3 → Celeron, unseen",0.990,0.66,0.037,53.3,1321.2 ± 12.5
+Gradient boosting,cel,"Celeron → Celeron, unseen",0.991,0.74,0.092,89.2,1280.1 ± 39.0
+Multilayer perceptron,fam,"i3 → i3, unseen",1.000,0.78,0.030,44.2,417.1 ± 162.2
+Multilayer perceptron,hwonly,"i3 → Celeron, seen",0.991,0.99,0.071,23.7,19.9 ± 5.9
+Multilayer perceptron,hw,"i3 → Celeron, unseen",0.989,0.66,0.079,60.0,1290.8 ± 106.5
+Multilayer perceptron,cel,"Celeron → Celeron, unseen",0.986,0.57,0.080,67.4,1378.9 ± 11.5
+Causal CNN,fam,"i3 → i3, unseen",0.996,0.96,0.072,62.7,182.0 ± 43.9
+Causal CNN,hwonly,"i3 → Celeron, seen",0.992,0.99,0.059,20.5,6.0 ± 1.5
+Causal CNN,hw,"i3 → Celeron, unseen",0.987,0.95,0.093,77.4,489.5 ± 47.0

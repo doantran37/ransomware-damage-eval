@@ -1,0 +1,9 @@
+Model,Features,AUC,Detection,FP,Median E,E (MB)
+Gradient boosting,all 24,1.000,0.67,0.003,12.4,543.5 ± 1.6
+Gradient boosting,without X₁,0.939,0.46,0.000,186.1,623.8 ± 14.8
+Gradient boosting,without X₂,1.000,0.98,0.000,5.0,243.8 ± 53.5
+Gradient boosting,without both,0.949,0.59,0.000,159.3,524.6 ± 27.4
+Multilayer perceptron,all 24,1.000,0.78,0.030,11.4,417.1 ± 162.2
+Multilayer perceptron,without X₁,0.940,0.54,0.043,165.6,601.1 ± 20.1
+Multilayer perceptron,without X₂,1.000,0.99,0.008,4.9,131.7 ± 71.6
+Multilayer perceptron,without both,0.915,0.56,0.005,186.0,544.3 ± 36.1

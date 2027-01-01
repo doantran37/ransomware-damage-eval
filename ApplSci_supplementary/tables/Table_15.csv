@@ -1,0 +1,8 @@
+Model,AUC,Out-of-fold: E,FP,Strict: E,FP,Fallback folds,"Strict, fallback folds left out: E"
+Gradient boosting,1.000,22.3,0.098,543.5,0.003,0/60,543.5
+Multilayer perceptron,1.000,52.0,0.092,417.1,0.030,12/60,95.4
+Random forest,1.000,168.6,0.070,403.1,0.027,0/60,403.1
+Causal CNN,0.996,82.9,0.090,182.0,0.072,0/60,182.0
+LSTM,0.837,713.5,0.167,207.7,0.168,0/60,207.7
+Logistic regression,0.964,497.2,0.050,376.1,0.083,0/6,376.1
+Cross-stream rule,0.869,451.5,0.167,451.5,0.167,0/6,451.5

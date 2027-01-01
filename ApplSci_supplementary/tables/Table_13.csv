@@ -1,0 +1,13 @@
+Configuration,Model,AUC,Detection,FP,E (MB),Median E
+"All 24 columns, 0.5 s",Gradient boosting,1.000,0.67,0.003,543.5 ± 1.6,12.4
+"All 24 columns, 0.5 s",Multilayer perceptron,1.000,0.78,0.030,417.1 ± 162.2,11.4
+Without duplicate column 21,Gradient boosting,1.000,0.67,0.003,543.5 ± 1.6,12.4
+Without duplicate column 21,Multilayer perceptron,1.000,0.93,0.083,242.0 ± 168.8,19.2
+Without nine entropy features,Gradient boosting,0.999,0.64,0.137,554.6 ± 19.0,45.4
+Without nine entropy features,Multilayer perceptron,0.999,0.77,0.160,451.4 ± 131.5,16.1
+Window 0.25 s,Gradient boosting,1.000,0.67,0.005,545.9 ± 1.9,19.2
+Window 0.25 s,Multilayer perceptron,0.999,0.70,0.055,511.9 ± 91.0,9.1
+Window 1 s,Gradient boosting,1.000,0.88,0.013,382.9 ± 48.5,10.2
+Window 1 s,Multilayer perceptron,1.000,1.00,0.072,182.0 ± 50.4,32.4
+Window 2 s,Gradient boosting,1.000,1.00,0.133,26.5 ± 1.6,3.9
+Window 2 s,Multilayer perceptron,1.000,1.00,0.050,152.5 ± 40.7,4.8

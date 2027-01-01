@@ -1,0 +1,53 @@
+Section,Quantity,Value,Unit,Script
+4.6,"gradient boosting, out-of-fold, budget 5 %: E",22.3,MB,res4b.py
+4.6,"gradient boosting, out-of-fold, budget 5 %: realised false-alarm rate",9.8,%,res4b.py
+4.6,"gradient boosting, strict, budget 5 %: E",543.5,MB,res4b.py
+4.6,"gradient boosting, strict, budget 5 %: realised false-alarm rate",0.3,%,res4b.py
+4.6,"gradient boosting, out-of-fold, budget 1 %: E",83.3,MB,res4b.py
+4.6,"gradient boosting, out-of-fold, budget 1 %: realised false-alarm rate",0.3,%,res4b.py
+4.6,multilayer perceptron: folds with a fallback threshold,12,of 60,chk7.py
+4.6,the same with every observed score as candidate,12,of 60,chk7.py
+4.6,"benign calibration executions with score 1 in those folds, minimum",3,of 50,chk7.py
+4.6,"the same, maximum",10,of 50,chk7.py
+3.5,"logit transformation, gbdt: test decisions that change in time or outcome",1,of 1200,chk8.py
+3.5,"logit transformation, gbdt: E before",543.54,MB,chk8.py
+3.5,"logit transformation, gbdt: E after",543.57,MB,chk8.py
+3.5,"logit transformation, mlp: test decisions that change in time or outcome",10,of 1200,chk8.py
+3.5,"logit transformation, mlp: E before",417.09,MB,chk8.py
+3.5,"logit transformation, mlp: E after",418.33,MB,chk8.py
+3.5,"logit transformation, rf: test decisions that change in time or outcome",0,of 1200,chk8.py
+3.5,"logit transformation, rf: E before",403.10,MB,chk8.py
+3.5,"logit transformation, rf: E after",403.10,MB,chk8.py
+3.5,"logit transformation, cnn: test decisions that change in time or outcome",6,of 1200,chk8.py
+3.5,"logit transformation, cnn: E before",182.00,MB,chk8.py
+3.5,"logit transformation, cnn: E after",182.07,MB,chk8.py
+3.5,"logit transformation, lstm: test decisions that change in time or outcome",2,of 1200,chk8.py
+3.5,"logit transformation, lstm: E before",207.68,MB,chk8.py
+3.5,"logit transformation, lstm: E after",207.68,MB,chk8.py
+3.5,"logit transformation, logreg: test decisions that change in time or outcome",0,of 120,chk8.py
+3.5,"logit transformation, logreg: E before",376.06,MB,chk8.py
+3.5,"logit transformation, logreg: E after",376.06,MB,chk8.py
+4.8.1,"gbdt, terminate 5 %: attacks never terminated",69.2,%,res4b.py
+4.8.1,"gbdt, arm 10 %, terminate 1 %: attacks never terminated",69.2,%,res4b.py
+4.8.1,gbdt: attacks that only arm the snapshot,0.0,%,chk7.py
+4.8.1,"mlp, terminate 5 %: attacks never terminated",45.4,%,res4b.py
+4.8.1,"mlp, arm 10 %, terminate 1 %: attacks never terminated",51.7,%,res4b.py
+4.8.1,mlp: attacks that only arm the snapshot,8.4,%,chk7.py
+4.8.1,"rf, terminate 5 %: attacks never terminated",15.3,%,res4b.py
+4.8.1,"rf, arm 10 %, terminate 1 %: attacks never terminated",17.5,%,res4b.py
+4.8.1,rf: attacks that only arm the snapshot,3.3,%,chk7.py
+4.8.1,"cnn, terminate 5 %: attacks never terminated",9.5,%,res4b.py
+4.8.1,"cnn, arm 10 %, terminate 1 %: attacks never terminated",16.1,%,res4b.py
+4.8.1,cnn: attacks that only arm the snapshot,8.0,%,chk7.py
+4.8.1,"lstm, terminate 5 %: attacks never terminated",10.3,%,res4b.py
+4.8.1,"lstm, arm 10 %, terminate 1 %: attacks never terminated",10.5,%,res4b.py
+4.8.1,lstm: attacks that only arm the snapshot,0.2,%,chk7.py
+4.8.1,"logreg, terminate 5 %: attacks never terminated",16.9,%,res4b.py
+4.8.1,"logreg, arm 10 %, terminate 1 %: attacks never terminated",80.8,%,res4b.py
+4.8.1,logreg: attacks that only arm the snapshot,70.8,%,chk7.py
+4.8.2,"CNN, arm 20 %, terminate 1 %: storage per benign execution",494.3,MB,dr7.py (precomputed from the traces)
+4.8.2,"CNN, arm 20 %, terminate 1 %: storage per attack",153.4,MB,dr7.py (precomputed from the traces)
+4.8.2,"CNN, arm 20 %, terminate 1 %: L",88.0,MB,"res4b.py, per4.py"
+4.8.2,"periodic snapshots, 30 s: storage per benign execution",494.4,MB,dr7.py (precomputed from the traces)
+4.8.2,"periodic snapshots, 30 s: storage per attack",1027.0,MB,dr7.py (precomputed from the traces)
+4.8.2,"periodic snapshots, 30 s: L",1703.7,MB,"res4b.py, per4.py"

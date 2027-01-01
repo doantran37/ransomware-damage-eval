@@ -1,0 +1,9 @@
+Model,Ransomware family,Benign program,Detection,FP,E (MB),E without WannaCry,Fallback
+Gradient boosting,seen,seen,1.00,0.003,9.4 ± 5.9,2.9,0/60
+Gradient boosting,unseen,seen,1.00,0.003,38.5 ± 30.3,6.6,0/60
+Gradient boosting,seen,unseen,0.67,0.003,533.3 ± 18.1,166.0,0/60
+Gradient boosting,unseen,unseen,0.67,0.003,535.5 ± 17.8,168.7,0/60
+Multilayer perceptron,seen,seen,1.00,0.003,13.4 ± 5.6,2.7,0/60
+Multilayer perceptron,unseen,seen,1.00,0.007,76.7 ± 34.3,3.4,0/60
+Multilayer perceptron,seen,unseen,0.70,0.020,488.1 ± 93.8,148.6,17/60
+Multilayer perceptron,unseen,unseen,0.79,0.040,405.5 ± 169.4,114.9,12/60

@@ -1,0 +1,13 @@
+Model,Response,AESCrypt,Firefox,Idle,Office,SDelete,Zip
+Gradient boosting,terminate 5 %,0,0,0,0,0,0
+Gradient boosting,10 % / 1 %,0,0,0,0,0,0
+Multilayer perceptron,terminate 5 %,0,0,1,0,17,0
+Multilayer perceptron,10 % / 1 %,0,0,0,0,13,0
+Random forest,terminate 5 %,0,0,15,0,0,0
+Random forest,10 % / 1 %,0,0,10,0,0,0
+Causal CNN,terminate 5 %,14,0,0,0,29,0
+Causal CNN,10 % / 1 %,7,0,0,0,0,0
+LSTM,terminate 5 %,1,0,0,0,100,0
+LSTM,10 % / 1 %,1,0,0,0,100,0
+Logistic regression,terminate 5 %,20,30,0,0,0,0
+Logistic regression,10 % / 1 %,0,10,0,0,0,0

@@ -1,0 +1,8 @@
+Model,Mean E,Mean L,"Spearman, 130 runs","Spearman, 6 family means"
+Gradient boosting,2043.8,2211.2,0.99,0.94
+Multilayer perceptron,1290.7,1415.9,0.98,0.89
+Random forest,249.4,291.8,0.93,0.83
+Causal CNN,112.6,171.1,0.86,1.00
+LSTM,125.3,171.0,0.84,0.89
+Logistic regression,269.3,350.9,0.92,0.94
+Cross-stream rule,351.9,507.5,0.95,1.00
